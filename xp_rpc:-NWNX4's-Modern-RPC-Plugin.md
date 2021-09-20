@@ -4,14 +4,16 @@ xp_rpc is a plugin that allows high performance RPC communication between an NWN
 
 # Why Use the Plugin?
 
-In the past, plugins were designed with a domain-oriented approach (i.e. data, health, system). The xp_rpc plugin potentially allows a more application-oriented approach. All domains (authentication, data, etc.) can how exists inside a scalable, distributable, performant microservice running on practically any environment fully (or partially) decoupled from the server itself.
+In the past, plugins were designed with a domain-oriented approach (i.e. data, health, system). The xp_rpc plugin potentially allows a more application-oriented approach. All domains (authentication, data, etc.) can now exist inside a scalable, distributable, performant microservice running on practically any environment fully (or partially) decoupled from the server itself.
 
 # How Does It Work
 
-The core system uses a handful of protobuf messages and services to build a data contract between the service and the NWN2 server. A microservice can then be developed in any supported language and define the service implementations for each of the NWNX endpoints used. A YAML configuration should then be manually set with the list of the service names and their respective paths. With the NWNX4 application running and the xp_rpc plugin installed, the plugin is ready to transmit requests to the microservice.
+The plugin uses a handful of protobuf messages and services to build a data contract between itself and the service. A microservice can then be developed in any supported language with a thorough definition of the service implementation. A YAML configuration should then be manually set with the list of the service names and their respective paths. With the NWNX4 application running with the xp_rpc plugin, the application is ready to transmit requests to the microservice.
 
 All that will be left is to send requests through the module using NWScript.
 
 `
 NWNXSetString("RPC", "TestService", "foo", 0, "bar");
 `
+
+In the example, "RPC" is the plugin, "TestService" is the name of the service defined for xp_rpc, and the rest is data sent as part of the request. The microservice should take the request and respond to it appropriately.
