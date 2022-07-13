@@ -7,7 +7,7 @@
 
 Improves server performance and allows running CLR/native code written in C# (and other CLR-compatible languages)
 
-[Download](https://nwn2dev.blob.core.windows.net/nwn2/NWNX4/AuroraServerNWScript_R12.zip) / [Source code (outdated)](https://github.com/SkywingvL/nwn2dev-public/)
+[Download](https://nwn2dev.blob.core.windows.net/nwn2/NWNX4/AuroraServerNWScript_R12.zip) | [Source code (outdated)](https://github.com/SkywingvL/nwn2dev-public/)
 
 ## AuroraServerExts
 
@@ -26,4 +26,4 @@ Adds new server features like:
 
 Execute LUA scripts
 
-[Source code](https://github.com/TerrahKitsune/xp_lua)
+[Download](https://github.com/TerrahKitsune/xp_lua/releases) | [Source code](https://github.com/TerrahKitsune/xp_lua)
