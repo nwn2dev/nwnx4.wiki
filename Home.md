@@ -1,1 +1,29 @@
 # Home
+
+
+# Community plugins:
+
+## AuroraServerNWScript
+
+Improves server performance and allows running CLR/native code written in C# (and other CLR-compatible languages)
+
+[Download](https://nwn2dev.blob.core.windows.net/nwn2/NWNX4/AuroraServerNWScript_R12.zip) / [Source code (outdated)](https://github.com/SkywingvL/nwn2dev-public/)
+
+## AuroraServerExts
+
+Adds new server features like:
+- Change the position where an object is displayed for a specific player
+- Create visual effects that are only visible to a specific player
+- Create fake players
+- Send custom chat messages
+- Change fog
+- Restart / crash the server
+- Generate crash dumps
+
+[Download](https://neverwintervault.org/project/nwn2/other/auroraserverexts-nwnx-plugins)
+
+## xp_lua
+
+Execute LUA scripts
+
+[Source code](https://github.com/TerrahKitsune/xp_lua)
