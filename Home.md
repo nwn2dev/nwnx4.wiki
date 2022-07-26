@@ -1,5 +1,11 @@
 # Home
 
+# Additional nwn2dev plugins
+
+Full list here: https://github.com/nwn2dev?q=nwnx4-plugin-
+
+- [xp_rpc](https://github.com/nwn2dev/nwnx4-plugin-rpc): Communicate with custom RPC microservices (written in Go)
+- [xp_tlk](https://github.com/nwn2dev/nwnx4-plugin-tlk): Read additional TLK files and resolve strrefs (written in Rust)
 
 # Community plugins:
 
