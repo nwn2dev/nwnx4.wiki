@@ -1,5 +1,3 @@
-# Home
-
 # Additional nwn2dev plugins
 
 Full list here: https://github.com/nwn2dev?q=nwnx4-plugin-
