@@ -26,6 +26,21 @@ Adds new server features like:
 
 [Download](https://neverwintervault.org/project/nwn2/other/auroraserverexts-nwnx-plugins)
 
+## xp_AspectManager
+
+- Adds lot of new possibility to manipulate the differents types of objects.
+- Allow to automaticaly scan the existing item appearances and manage lists
+- Fix belt visualisation
+
+[More info and Download](http://septirage.com/nwn2/plugin.php?id=xpAM#xpAM)
+
+## xp_MsgServer
+
+- Allow to have some secure login system again. Before any access on character creation or vault view
+- Open some easy access for other plugin that will want to use the Server Reception Message access
+
+[More info and Download](http://septirage.com/nwn2/plugin.php?id=xpMsgSrv#xpMsgSrv)
+
 ## xp_lua
 
 Execute LUA scripts
