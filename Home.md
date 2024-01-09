@@ -26,6 +26,12 @@ Adds new server features like:
 
 [Download](https://neverwintervault.org/project/nwn2/other/auroraserverexts-nwnx-plugins)
 
+# AuroraServerVault
+
+Synchronize and share characters between multiple machines for multi-server game worlds
+
+[Download](https://neverwintervault.org/project/nwn2/other/tool/auroraservervault-nwnx4-server-vault-synchronization-plugin)
+
 ## xp_AspectManager
 
 - Adds lot of new possibility to manipulate the differents types of objects.
