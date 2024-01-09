@@ -26,7 +26,7 @@ Adds new server features like:
 
 [Download](https://neverwintervault.org/project/nwn2/other/auroraserverexts-nwnx-plugins)
 
-# AuroraServerVault
+## AuroraServerVault
 
 Synchronize and share characters between multiple machines for multi-server game worlds
 
