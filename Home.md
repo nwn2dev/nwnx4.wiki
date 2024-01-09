@@ -1,4 +1,4 @@
-# Additional nwn2dev plugins
+# Additional plugins from nwn2dev
 
 Full list here: https://github.com/nwn2dev?q=nwnx4-plugin-
 
