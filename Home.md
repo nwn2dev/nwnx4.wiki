@@ -54,3 +54,9 @@ Synchronize and share characters between multiple machines for multi-server game
 Execute LUA scripts
 
 [Download](https://github.com/TerrahKitsune/xp_lua/releases) | [Source code](https://github.com/TerrahKitsune/xp_lua)
+
+### xp_fix
+
+Removes dodge and ability bonus limits
+
+[Download](xp_fix.zip)
