@@ -26,7 +26,7 @@ Adds new server features like:
 - Restart / crash the server
 - Generate crash dumps
 
-[Download](https://neverwintervault.org/project/nwn2/other/auroraserverexts-nwnx-plugins)
+[Download](https://nwn2dev.blob.core.windows.net/nwn2/NWNX4/AuroraServerExts_R3.zip) | [Outdated version on the vault](https://neverwintervault.org/project/nwn2/other/auroraserverexts-nwnx-plugins)
 
 ### AuroraServerVault
 
